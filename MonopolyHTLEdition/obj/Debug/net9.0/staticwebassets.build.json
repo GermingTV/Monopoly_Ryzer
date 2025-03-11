@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "0wsTMvTT4aC4Ec1zRnoCET4fPIXKihVf+hGePdltm10=",
+  "Hash": "1GRUJww7tLZsGRITV+Vxk06v+mmA3tuQbw0O43TPrkI=",
   "Source": "MonopolyHTLEdition",
   "BasePath": "/",
   "Mode": "Root",
@@ -31,8 +31,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "WasmResource",
       "AssetTraitValue": "manifest",
-      "Fingerprint": "vwopbg9q84",
-      "Integrity": "oXrXWbP7i/i00fUibURaBfIeLfrinQ4LfsX4TLmK62s=",
+      "Fingerprint": "uo2ikqm2t3",
+      "Integrity": "4gUtYW1TjhypvkySZelTeZAPsh1q3RzGBoQ524t/Sek=",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "obj\\Debug\\net9.0\\blazor.boot.json"
@@ -829,8 +829,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "WasmResource",
       "AssetTraitValue": "symbol",
-      "Fingerprint": "k493zhow0e",
-      "Integrity": "9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y=",
+      "Fingerprint": "b7vltmdc14",
+      "Integrity": "N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo=",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "obj\\Debug\\net9.0\\MonopolyHTLEdition.pdb"
@@ -850,8 +850,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "WasmResource",
       "AssetTraitValue": "runtime",
-      "Fingerprint": "grvrvujx55",
-      "Integrity": "dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY=",
+      "Fingerprint": "y7k784l63k",
+      "Integrity": "4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ=",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\webcil\\MonopolyHTLEdition.wasm"
@@ -5036,12 +5036,12 @@
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\System.Data.wasm"
     },
     {
-      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-yqh0hzjag1.gz",
+      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-neicxq5vii.gz",
       "SourceId": "MonopolyHTLEdition",
       "SourceType": "Computed",
       "ContentRoot": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "/",
-      "RelativePath": "MonopolyHTLEdition#[.{fingerprint=yqh0hzjag1}]!.bundle.scp.css.gz",
+      "RelativePath": "MonopolyHTLEdition#[.{fingerprint=neicxq5vii}]!.bundle.scp.css.gz",
       "AssetKind": "All",
       "AssetMode": "Reference",
       "AssetRole": "Alternative",
@@ -5050,8 +5050,8 @@
       "RelatedAsset": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\MonopolyHTLEdition.bundle.scp.css",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "4jgyp2iksc",
-      "Integrity": "0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=",
+      "Fingerprint": "6xkuradqeq",
+      "Integrity": "anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\MonopolyHTLEdition.bundle.scp.css"
@@ -6149,12 +6149,12 @@
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\System.Runtime.Numerics.wasm"
     },
     {
-      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-k493zhow0e.gz",
+      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-b7vltmdc14.gz",
       "SourceId": "MonopolyHTLEdition",
       "SourceType": "Computed",
       "ContentRoot": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "/",
-      "RelativePath": "_framework/MonopolyHTLEdition#[.{fingerprint=k493zhow0e}]!.pdb.gz",
+      "RelativePath": "_framework/MonopolyHTLEdition#[.{fingerprint=b7vltmdc14}]!.pdb.gz",
       "AssetKind": "Build",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -6163,8 +6163,8 @@
       "RelatedAsset": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\MonopolyHTLEdition.pdb",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "gaunz9lwlj",
-      "Integrity": "6O/4nQDGzUPf2aD+cj/TDtxhHE+zQFPSI2CLAgg6vng=",
+      "Fingerprint": "l7sxbh2hmw",
+      "Integrity": "ETwtVuK3Z+ZS0/D0LNoEXDuhKEUCwLF3ff6yuCaNSDg=",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\MonopolyHTLEdition.pdb"
@@ -8669,12 +8669,12 @@
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\icudt_CJK.dat"
     },
     {
-      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-grvrvujx55.gz",
+      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-y7k784l63k.gz",
       "SourceId": "MonopolyHTLEdition",
       "SourceType": "Computed",
       "ContentRoot": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "/",
-      "RelativePath": "_framework/MonopolyHTLEdition#[.{fingerprint=grvrvujx55}]!.wasm.gz",
+      "RelativePath": "_framework/MonopolyHTLEdition#[.{fingerprint=y7k784l63k}]!.wasm.gz",
       "AssetKind": "Build",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -8683,8 +8683,8 @@
       "RelatedAsset": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\MonopolyHTLEdition.wasm",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "u0ynumw6ns",
-      "Integrity": "An41t81xxyXWiGwxRN8k+PGqnw6QH8VxYgWLsIOXLoc=",
+      "Fingerprint": "c31itbvje1",
+      "Integrity": "+DDDtYvNxKD8yeH5WL56Up3JN1r9yWITxaulh6qitls=",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\MonopolyHTLEdition.wasm"
@@ -8879,7 +8879,7 @@
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\System.Web.HttpUtility.wasm"
     },
     {
-      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\vb80gn5y7w-vwopbg9q84.gz",
+      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\vb80gn5y7w-uo2ikqm2t3.gz",
       "SourceId": "MonopolyHTLEdition",
       "SourceType": "Computed",
       "ContentRoot": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\",
@@ -8893,8 +8893,8 @@
       "RelatedAsset": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\blazor.boot.json",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "cauu5yb77q",
-      "Integrity": "LK7Hjwy6ws//W2XyYJBMx94uLymYtJFVzSFjv79thas=",
+      "Fingerprint": "0nf70cn8lq",
+      "Integrity": "7Go+7acMg7JozNHFVTuP8bnDCk3NUmhDNOw1v+bsJd0=",
       "CopyToOutputDirectory": "PreserveNewest",
       "CopyToPublishDirectory": "Never",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\blazor.boot.json"
@@ -9257,12 +9257,12 @@
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\System.Runtime.Serialization.wasm"
     },
     {
-      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-yqh0hzjag1.gz",
+      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-neicxq5vii.gz",
       "SourceId": "MonopolyHTLEdition",
       "SourceType": "Computed",
       "ContentRoot": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "/",
-      "RelativePath": "MonopolyHTLEdition#[.{fingerprint=yqh0hzjag1}]?.styles.css.gz",
+      "RelativePath": "MonopolyHTLEdition#[.{fingerprint=neicxq5vii}]?.styles.css.gz",
       "AssetKind": "All",
       "AssetMode": "CurrentProject",
       "AssetRole": "Alternative",
@@ -9271,8 +9271,8 @@
       "RelatedAsset": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\bundle\\MonopolyHTLEdition.styles.css",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "4jgyp2iksc",
-      "Integrity": "0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=",
+      "Fingerprint": "6xkuradqeq",
+      "Integrity": "anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\bundle\\MonopolyHTLEdition.styles.css"
@@ -9628,8 +9628,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "ScopedCss",
       "AssetTraitValue": "ApplicationBundle",
-      "Fingerprint": "yqh0hzjag1",
-      "Integrity": "2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=",
+      "Fingerprint": "neicxq5vii",
+      "Integrity": "L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\bundle\\MonopolyHTLEdition.styles.css"
@@ -9649,8 +9649,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "ScopedCss",
       "AssetTraitValue": "ProjectBundle",
-      "Fingerprint": "yqh0hzjag1",
-      "Integrity": "2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=",
+      "Fingerprint": "neicxq5vii",
+      "Integrity": "L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\MonopolyHTLEdition.bundle.scp.css"
@@ -9740,6 +9740,27 @@
       "OriginalItemSpec": "wwwroot\\image\\Drake.jpg"
     },
     {
+      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\dorianHaus-Billig.png",
+      "SourceId": "MonopolyHTLEdition",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\",
+      "BasePath": "/",
+      "RelativePath": "image/FieldHTL/dorianHaus-Billig#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "tzis82zks4",
+      "Integrity": "Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\image\\FieldHTL\\dorianHaus-Billig.png"
+    },
+    {
       "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\LookedInAlien.jpg",
       "SourceId": "MonopolyHTLEdition",
       "SourceType": "Discovered",
@@ -9759,6 +9780,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\image\\LookedInAlien.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\MonopolyCover.png",
+      "SourceId": "MonopolyHTLEdition",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\",
+      "BasePath": "/",
+      "RelativePath": "image/MonopolyCover#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nvel7qfbiz",
+      "Integrity": "bQKcVdi+Q2S4B9baxOFCUOFDurYm9UxpGbawW50neTI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\image\\MonopolyCover.png"
     },
     {
       "Identity": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\SkibbidyToilet.jpg",
@@ -10768,7 +10810,46 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"oXrXWbP7i/i00fUibURaBfIeLfrinQ4LfsX4TLmK62s=\""
+          "Value": "\"4gUtYW1TjhypvkySZelTeZAPsh1q3RzGBoQ524t/Sek=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4gUtYW1TjhypvkySZelTeZAPsh1q3RzGBoQ524t/Sek="
+        }
+      ]
+    },
+    {
+      "Route": "_framework/blazor.boot.json",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\vb80gn5y7w-uo2ikqm2t3.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000081162243"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12320"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7Go+7acMg7JozNHFVTuP8bnDCk3NUmhDNOw1v+bsJd0=\""
         },
         {
           "Name": "Last-Modified",
@@ -10777,45 +10858,6 @@
         {
           "Name": "Cache-Control",
           "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-oXrXWbP7i/i00fUibURaBfIeLfrinQ4LfsX4TLmK62s="
-        }
-      ]
-    },
-    {
-      "Route": "_framework/blazor.boot.json",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\vb80gn5y7w-vwopbg9q84.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000081168831"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "12319"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"LK7Hjwy6ws//W2XyYJBMx94uLymYtJFVzSFjv79thas=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:54:02 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
         },
         {
           "Name": "Content-Encoding",
@@ -10831,19 +10873,19 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"oXrXWbP7i/i00fUibURaBfIeLfrinQ4LfsX4TLmK62s=\""
+          "Value": "W/\"4gUtYW1TjhypvkySZelTeZAPsh1q3RzGBoQ524t/Sek=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-oXrXWbP7i/i00fUibURaBfIeLfrinQ4LfsX4TLmK62s="
+          "Value": "sha256-4gUtYW1TjhypvkySZelTeZAPsh1q3RzGBoQ524t/Sek="
         }
       ]
     },
     {
       "Route": "_framework/blazor.boot.json.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\vb80gn5y7w-vwopbg9q84.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\vb80gn5y7w-uo2ikqm2t3.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -10852,7 +10894,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12319"
+          "Value": "12320"
         },
         {
           "Name": "Content-Type",
@@ -10860,11 +10902,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"LK7Hjwy6ws//W2XyYJBMx94uLymYtJFVzSFjv79thas=\""
+          "Value": "\"7Go+7acMg7JozNHFVTuP8bnDCk3NUmhDNOw1v+bsJd0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:54:02 GMT"
+          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -10882,7 +10924,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-LK7Hjwy6ws//W2XyYJBMx94uLymYtJFVzSFjv79thas="
+          "Value": "sha256-7Go+7acMg7JozNHFVTuP8bnDCk3NUmhDNOw1v+bsJd0="
         }
       ]
     },
@@ -21752,168 +21794,7 @@
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.grvrvujx55.wasm",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\MonopolyHTLEdition.wasm",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "17173"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/wasm"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "grvrvujx55"
-        },
-        {
-          "Name": "label",
-          "Value": "_framework/MonopolyHTLEdition.wasm"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY="
-        }
-      ]
-    },
-    {
-      "Route": "_framework/MonopolyHTLEdition.grvrvujx55.wasm",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-grvrvujx55.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000151171580"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "6614"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"An41t81xxyXWiGwxRN8k+PGqnw6QH8VxYgWLsIOXLoc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/wasm"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "grvrvujx55"
-        },
-        {
-          "Name": "label",
-          "Value": "_framework/MonopolyHTLEdition.wasm"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY="
-        }
-      ]
-    },
-    {
-      "Route": "_framework/MonopolyHTLEdition.grvrvujx55.wasm.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-grvrvujx55.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "6614"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "application/wasm"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"An41t81xxyXWiGwxRN8k+PGqnw6QH8VxYgWLsIOXLoc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "grvrvujx55"
-        },
-        {
-          "Name": "label",
-          "Value": "_framework/MonopolyHTLEdition.wasm.gz"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-An41t81xxyXWiGwxRN8k+PGqnw6QH8VxYgWLsIOXLoc="
-        }
-      ]
-    },
-    {
-      "Route": "_framework/MonopolyHTLEdition.k493zhow0e.pdb",
+      "Route": "_framework/MonopolyHTLEdition.b7vltmdc14.pdb",
       "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\MonopolyHTLEdition.pdb",
       "Selectors": [],
       "ResponseHeaders": [
@@ -21923,7 +21804,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "23448"
+          "Value": "23560"
         },
         {
           "Name": "Content-Type",
@@ -21931,11 +21812,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y=\""
+          "Value": "\"N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -21945,7 +21826,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "k493zhow0e"
+          "Value": "b7vltmdc14"
         },
         {
           "Name": "label",
@@ -21953,18 +21834,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y="
+          "Value": "sha256-N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo="
         }
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.k493zhow0e.pdb",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-k493zhow0e.gz",
+      "Route": "_framework/MonopolyHTLEdition.b7vltmdc14.pdb",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-b7vltmdc14.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000058380524"
+          "Quality": "0.000058038305"
         }
       ],
       "ResponseHeaders": [
@@ -21974,15 +21855,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "17128"
+          "Value": "17229"
         },
         {
           "Name": "ETag",
-          "Value": "\"6O/4nQDGzUPf2aD+cj/TDtxhHE+zQFPSI2CLAgg6vng=\""
+          "Value": "\"ETwtVuK3Z+ZS0/D0LNoEXDuhKEUCwLF3ff6yuCaNSDg=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22002,13 +21883,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y=\""
+          "Value": "W/\"N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "k493zhow0e"
+          "Value": "b7vltmdc14"
         },
         {
           "Name": "label",
@@ -22016,13 +21897,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y="
+          "Value": "sha256-N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo="
         }
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.k493zhow0e.pdb.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-k493zhow0e.gz",
+      "Route": "_framework/MonopolyHTLEdition.b7vltmdc14.pdb.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-b7vltmdc14.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -22031,7 +21912,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "17128"
+          "Value": "17229"
         },
         {
           "Name": "Content-Type",
@@ -22039,11 +21920,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"6O/4nQDGzUPf2aD+cj/TDtxhHE+zQFPSI2CLAgg6vng=\""
+          "Value": "\"ETwtVuK3Z+ZS0/D0LNoEXDuhKEUCwLF3ff6yuCaNSDg=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22061,7 +21942,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "k493zhow0e"
+          "Value": "b7vltmdc14"
         },
         {
           "Name": "label",
@@ -22069,7 +21950,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-6O/4nQDGzUPf2aD+cj/TDtxhHE+zQFPSI2CLAgg6vng="
+          "Value": "sha256-ETwtVuK3Z+ZS0/D0LNoEXDuhKEUCwLF3ff6yuCaNSDg="
         }
       ]
     },
@@ -22084,7 +21965,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "23448"
+          "Value": "23560"
         },
         {
           "Name": "Content-Type",
@@ -22092,11 +21973,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y=\""
+          "Value": "\"N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22106,18 +21987,18 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y="
+          "Value": "sha256-N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.pdb",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-k493zhow0e.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-b7vltmdc14.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000058380524"
+          "Quality": "0.000058038305"
         }
       ],
       "ResponseHeaders": [
@@ -22127,15 +22008,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "17128"
+          "Value": "17229"
         },
         {
           "Name": "ETag",
-          "Value": "\"6O/4nQDGzUPf2aD+cj/TDtxhHE+zQFPSI2CLAgg6vng=\""
+          "Value": "\"ETwtVuK3Z+ZS0/D0LNoEXDuhKEUCwLF3ff6yuCaNSDg=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22155,19 +22036,19 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y=\""
+          "Value": "W/\"N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-9LfhTi24w60Zd2dkBpTR7nPYEzNoeLzc2hfyXIqcl1Y="
+          "Value": "sha256-N7Zwa5WlXGJ63o+m2C9AWtbg5JoKLTFddcpANvkqvWo="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.pdb.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-k493zhow0e.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\ckbl96vx7c-b7vltmdc14.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -22176,7 +22057,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "17128"
+          "Value": "17229"
         },
         {
           "Name": "Content-Type",
@@ -22184,11 +22065,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"6O/4nQDGzUPf2aD+cj/TDtxhHE+zQFPSI2CLAgg6vng=\""
+          "Value": "\"ETwtVuK3Z+ZS0/D0LNoEXDuhKEUCwLF3ff6yuCaNSDg=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22206,7 +22087,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-6O/4nQDGzUPf2aD+cj/TDtxhHE+zQFPSI2CLAgg6vng="
+          "Value": "sha256-ETwtVuK3Z+ZS0/D0LNoEXDuhKEUCwLF3ff6yuCaNSDg="
         }
       ]
     },
@@ -22221,7 +22102,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "17173"
+          "Value": "17685"
         },
         {
           "Name": "Content-Type",
@@ -22229,11 +22110,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY=\""
+          "Value": "\"4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:17 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22243,18 +22124,18 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY="
+          "Value": "sha256-4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.wasm",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-grvrvujx55.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-y7k784l63k.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000151171580"
+          "Quality": "0.000148126204"
         }
       ],
       "ResponseHeaders": [
@@ -22264,15 +22145,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "6614"
+          "Value": "6750"
         },
         {
           "Name": "ETag",
-          "Value": "\"An41t81xxyXWiGwxRN8k+PGqnw6QH8VxYgWLsIOXLoc=\""
+          "Value": "\"+DDDtYvNxKD8yeH5WL56Up3JN1r9yWITxaulh6qitls=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22292,19 +22173,19 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY=\""
+          "Value": "W/\"4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-dP8E2X/7GTv7wwKA3nf2Zl4Ecb02aoBR6/UnsUALwbY="
+          "Value": "sha256-4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.wasm.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-grvrvujx55.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-y7k784l63k.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -22313,7 +22194,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "6614"
+          "Value": "6750"
         },
         {
           "Name": "Content-Type",
@@ -22321,11 +22202,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"An41t81xxyXWiGwxRN8k+PGqnw6QH8VxYgWLsIOXLoc=\""
+          "Value": "\"+DDDtYvNxKD8yeH5WL56Up3JN1r9yWITxaulh6qitls=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 18:04:40 GMT"
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -22343,7 +22224,168 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-An41t81xxyXWiGwxRN8k+PGqnw6QH8VxYgWLsIOXLoc="
+          "Value": "sha256-+DDDtYvNxKD8yeH5WL56Up3JN1r9yWITxaulh6qitls="
+        }
+      ]
+    },
+    {
+      "Route": "_framework/MonopolyHTLEdition.y7k784l63k.wasm",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\bin\\Debug\\net9.0\\wwwroot\\_framework\\MonopolyHTLEdition.wasm",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17685"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/wasm"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:15:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y7k784l63k"
+        },
+        {
+          "Name": "label",
+          "Value": "_framework/MonopolyHTLEdition.wasm"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ="
+        }
+      ]
+    },
+    {
+      "Route": "_framework/MonopolyHTLEdition.y7k784l63k.wasm",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-y7k784l63k.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000148126204"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6750"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+DDDtYvNxKD8yeH5WL56Up3JN1r9yWITxaulh6qitls=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/wasm"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y7k784l63k"
+        },
+        {
+          "Name": "label",
+          "Value": "_framework/MonopolyHTLEdition.wasm"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4jXuNwzKXijZfV8U5a8JJ6oKVpSmp7Xp4SlimpdqdRQ="
+        }
+      ]
+    },
+    {
+      "Route": "_framework/MonopolyHTLEdition.y7k784l63k.wasm.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\tr2qltncco-y7k784l63k.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6750"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/wasm"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+DDDtYvNxKD8yeH5WL56Up3JN1r9yWITxaulh6qitls=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:15:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y7k784l63k"
+        },
+        {
+          "Name": "label",
+          "Value": "_framework/MonopolyHTLEdition.wasm.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+DDDtYvNxKD8yeH5WL56Up3JN1r9yWITxaulh6qitls="
         }
       ]
     },
@@ -71764,6 +71806,88 @@
       ]
     },
     {
+      "Route": "image/FieldHTL/dorianHaus-Billig.png",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\dorianHaus-Billig.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "963120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 18:26:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ="
+        }
+      ]
+    },
+    {
+      "Route": "image/FieldHTL/dorianHaus-Billig.tzis82zks4.png",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\dorianHaus-Billig.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "963120"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 18:26:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tzis82zks4"
+        },
+        {
+          "Name": "label",
+          "Value": "image/FieldHTL/dorianHaus-Billig.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ="
+        }
+      ]
+    },
+    {
       "Route": "image/LookedInAlien.fwugv8t0l4.jpg",
       "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\LookedInAlien.jpg",
       "Selectors": [],
@@ -71842,6 +71966,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-kZCaMZ55tIf0+OKXvNA/W2UdWDhW46iE65injZKZpgc="
+        }
+      ]
+    },
+    {
+      "Route": "image/MonopolyCover.nvel7qfbiz.png",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\MonopolyCover.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21782"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bQKcVdi+Q2S4B9baxOFCUOFDurYm9UxpGbawW50neTI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nvel7qfbiz"
+        },
+        {
+          "Name": "label",
+          "Value": "image/MonopolyCover.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bQKcVdi+Q2S4B9baxOFCUOFDurYm9UxpGbawW50neTI="
+        }
+      ]
+    },
+    {
+      "Route": "image/MonopolyCover.png",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\MonopolyCover.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21782"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bQKcVdi+Q2S4B9baxOFCUOFDurYm9UxpGbawW50neTI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bQKcVdi+Q2S4B9baxOFCUOFDurYm9UxpGbawW50neTI="
         }
       ]
     },
@@ -85339,12 +85545,12 @@
     },
     {
       "Route": "MonopolyHTLEdition.bundle.scp.css",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-yqh0hzjag1.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-neicxq5vii.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000745156483"
+          "Quality": "0.000837520938"
         }
       ],
       "ResponseHeaders": [
@@ -85354,15 +85560,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1341"
+          "Value": "1193"
         },
         {
           "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85382,13 +85588,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
+          "Value": "W/\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
         }
       ]
     },
@@ -85403,7 +85609,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4275"
+          "Value": "3770"
         },
         {
           "Name": "Content-Type",
@@ -85411,11 +85617,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
+          "Value": "\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85425,13 +85631,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
         }
       ]
     },
     {
       "Route": "MonopolyHTLEdition.bundle.scp.css.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-yqh0hzjag1.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-neicxq5vii.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -85440,7 +85646,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1341"
+          "Value": "1193"
         },
         {
           "Name": "Content-Type",
@@ -85448,11 +85654,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85470,18 +85676,18 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI="
+          "Value": "sha256-anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8="
         }
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.styles.css",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-yqh0hzjag1.gz",
+      "Route": "MonopolyHTLEdition.neicxq5vii.bundle.scp.css",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-neicxq5vii.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000745156483"
+          "Quality": "0.000837520938"
         }
       ],
       "ResponseHeaders": [
@@ -85491,152 +85697,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1341"
+          "Value": "1193"
         },
         {
           "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
-        }
-      ]
-    },
-    {
-      "Route": "MonopolyHTLEdition.styles.css",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\bundle\\MonopolyHTLEdition.styles.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "4275"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
-        }
-      ]
-    },
-    {
-      "Route": "MonopolyHTLEdition.styles.css.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-yqh0hzjag1.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1341"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI="
-        }
-      ]
-    },
-    {
-      "Route": "MonopolyHTLEdition.yqh0hzjag1.bundle.scp.css",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-yqh0hzjag1.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000745156483"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "1341"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85656,13 +85725,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
+          "Value": "W/\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yqh0hzjag1"
+          "Value": "neicxq5vii"
         },
         {
           "Name": "label",
@@ -85670,12 +85739,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
         }
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.yqh0hzjag1.bundle.scp.css",
+      "Route": "MonopolyHTLEdition.neicxq5vii.bundle.scp.css",
       "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\MonopolyHTLEdition.bundle.scp.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -85685,7 +85754,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4275"
+          "Value": "3770"
         },
         {
           "Name": "Content-Type",
@@ -85693,11 +85762,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
+          "Value": "\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85707,7 +85776,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yqh0hzjag1"
+          "Value": "neicxq5vii"
         },
         {
           "Name": "label",
@@ -85715,13 +85784,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
         }
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.yqh0hzjag1.bundle.scp.css.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-yqh0hzjag1.gz",
+      "Route": "MonopolyHTLEdition.neicxq5vii.bundle.scp.css.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\4k5tyz3lhh-neicxq5vii.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -85730,7 +85799,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1341"
+          "Value": "1193"
         },
         {
           "Name": "Content-Type",
@@ -85738,11 +85807,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85760,7 +85829,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yqh0hzjag1"
+          "Value": "neicxq5vii"
         },
         {
           "Name": "label",
@@ -85768,18 +85837,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI="
+          "Value": "sha256-anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8="
         }
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.yqh0hzjag1.styles.css",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-yqh0hzjag1.gz",
+      "Route": "MonopolyHTLEdition.neicxq5vii.styles.css",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-neicxq5vii.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000745156483"
+          "Quality": "0.000837520938"
         }
       ],
       "ResponseHeaders": [
@@ -85789,15 +85858,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1341"
+          "Value": "1193"
         },
         {
           "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85817,13 +85886,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
+          "Value": "W/\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yqh0hzjag1"
+          "Value": "neicxq5vii"
         },
         {
           "Name": "label",
@@ -85831,12 +85900,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
         }
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.yqh0hzjag1.styles.css",
+      "Route": "MonopolyHTLEdition.neicxq5vii.styles.css",
       "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\bundle\\MonopolyHTLEdition.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -85846,7 +85915,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "4275"
+          "Value": "3770"
         },
         {
           "Name": "Content-Type",
@@ -85854,11 +85923,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o=\""
+          "Value": "\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85868,7 +85937,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yqh0hzjag1"
+          "Value": "neicxq5vii"
         },
         {
           "Name": "label",
@@ -85876,13 +85945,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-2iZ55ZHnnbEg3BiKaj4uz3otesU/X6EHKdeiYKCbR/o="
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
         }
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.yqh0hzjag1.styles.css.gz",
-      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-yqh0hzjag1.gz",
+      "Route": "MonopolyHTLEdition.neicxq5vii.styles.css.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-neicxq5vii.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -85891,7 +85960,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1341"
+          "Value": "1193"
         },
         {
           "Name": "Content-Type",
@@ -85899,11 +85968,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI=\""
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 11 Mar 2025 17:52:43 GMT"
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -85921,7 +85990,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "yqh0hzjag1"
+          "Value": "neicxq5vii"
         },
         {
           "Name": "label",
@@ -85929,7 +85998,144 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-0FZZdXXd3HacYgLwDYoHAOiEw4CuaLzHayjZ3ug+gnI="
+          "Value": "sha256-anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8="
+        }
+      ]
+    },
+    {
+      "Route": "MonopolyHTLEdition.styles.css",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-neicxq5vii.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000837520938"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1193"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
+        }
+      ]
+    },
+    {
+      "Route": "MonopolyHTLEdition.styles.css",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\scopedcss\\bundle\\MonopolyHTLEdition.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3770"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="
+        }
+      ]
+    },
+    {
+      "Route": "MonopolyHTLEdition.styles.css.gz",
+      "AssetFile": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\Debug\\net9.0\\compressed\\x3kz4n85x6-neicxq5vii.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1193"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 11 Mar 2025 19:11:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-anjwHjuUPRdrr2C2ch9anCaTzoh2jLS5T25BChywtK8="
         }
       ]
     },
