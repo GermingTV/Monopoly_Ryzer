@@ -1485,10 +1485,6 @@ C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\System.Security.Cryptography.X509Certificates.1lmojhcni4.wasm.gz
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\System.Security.Cryptography.9qczpn3q1h.wasm.gz
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json
-C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.m8pgmy6b36.pdb
-C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.tw8ndrb1k1.wasm
-C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.m8pgmy6b36.pdb.gz
-C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.tw8ndrb1k1.wasm.gz
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json.gz
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\MonopolyHTLEdition.staticwebassets.runtime.json
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\MonopolyHTLEdition.staticwebassets.endpoints.json
@@ -2149,9 +2145,6 @@ C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\tn2lxuj2i0-tjcz0u77k5.gz
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\1kvan7auqm-tptq2av103.gz
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\91lszt0r14-lfu7j35m59.gz
-C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\tr2qltncco-tw8ndrb1k1.gz
-C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\ckbl96vx7c-m8pgmy6b36.gz
-C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\vb80gn5y7w-xhyts7gfmf.gz
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\staticwebassets.development.json
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\staticwebassets.build.endpoints.json
@@ -2166,3 +2159,10 @@ C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\refint\MonopolyHTLEdition.dll
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\MonopolyHTLEdition.pdb
 C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\ref\MonopolyHTLEdition.dll
+C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.k493zhow0e.pdb
+C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.grvrvujx55.wasm
+C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.k493zhow0e.pdb.gz
+C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.grvrvujx55.wasm.gz
+C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\tr2qltncco-grvrvujx55.gz
+C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\ckbl96vx7c-k493zhow0e.gz
+C:\Users\leohe\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\vb80gn5y7w-vwopbg9q84.gz
