@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "MonopolyHTLEdition",
   "resources": {
-    "hash": "sha256-HFkI+qyVcS/BeEczeghNd37QaOl2kFj4VhZ+1LUwnbo=",
+    "hash": "sha256-vAzO825/+kbRRn519ktDJdTalM/tWXbe8P6P0ZmpjUE=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Authorization.qe23mgxr71.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.flveird317.wasm": "Microsoft.AspNetCore.Components.wasm",
@@ -201,8 +201,8 @@
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
-      "MonopolyHTLEdition.193pg2fvnk.wasm": "MonopolyHTLEdition.wasm",
-      "MonopolyHTLEdition.c6zsmyxcgz.pdb": "MonopolyHTLEdition.pdb"
+      "MonopolyHTLEdition.je16vf7hsw.wasm": "MonopolyHTLEdition.wasm",
+      "MonopolyHTLEdition.f4txze39de.pdb": "MonopolyHTLEdition.pdb"
     },
     "jsModuleNative": {
       "dotnet.native.8bti36lthm.js": "sha256-HFADmT26AarHu4tMjFaTPxINmQjBJGtdPN+CKjtNMFE="
@@ -412,10 +412,10 @@
       "WindowsBase.377bly7twj.wasm": "sha256-0VmBdMjdc0nZGHDSfaGirT6y3mJTM0qx8eqCUC/rpiE=",
       "mscorlib.o0184ey5ia.wasm": "sha256-2GxNKZQJVJvYMUxSTuXa5V2qxawSMMHZtwG33SKVCZU=",
       "netstandard.hb3h2rr8mk.wasm": "sha256-DWn9+RH/ElZQ6imlYqVwZvir1KTzNwY18AzGmnyiymU=",
-      "MonopolyHTLEdition.193pg2fvnk.wasm": "sha256-teSDZ4vMr6EXsz3M2omEMyYjp9VUZ/HwIjvwA+MD60c="
+      "MonopolyHTLEdition.je16vf7hsw.wasm": "sha256-ZejJZwnd77SXjstESLspk1Nk+V2B678qw8Z4L5O1Vk8="
     },
     "pdb": {
-      "MonopolyHTLEdition.c6zsmyxcgz.pdb": "sha256-7LAFFRWr0RjmWeObg8uMj38aL7x86IzW6py0m2jZQmU="
+      "MonopolyHTLEdition.f4txze39de.pdb": "sha256-UYMfC4E+NZeByBvMtXOOcAWpIJXZNBDahgJBQ4uAbSc="
     }
   },
   "cacheBootResources": true,
