@@ -2569,10 +2569,6 @@ C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\System.Security.Cryptography.X509Certificates.1lmojhcni4.wasm.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\System.Security.Cryptography.9qczpn3q1h.wasm.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.k9dp2iqf4i.pdb
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.c83sys1ah9.wasm
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.k9dp2iqf4i.pdb.gz
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.c83sys1ah9.wasm.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\MonopolyHTLEdition.staticwebassets.runtime.json
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\MonopolyHTLEdition.staticwebassets.endpoints.json
@@ -2983,7 +2979,6 @@ C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\scopedcss\projectbundle\MonopolyHTLEdition.bundle.scp.css
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\blazor.build.boot-extension.json
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\blazor.boot.json
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\6jrg8h92vi-8b1uf25zhm.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\so0tuaj38x-25yj4w29tt.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\dxeaieer5h-t1cqhe9u97.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\ytuiuj907p-c2jlpeoesf.gz
@@ -3031,8 +3026,6 @@ C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\x0up2b1kid-cbrupsor3z.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\yi9pi2r2i2-iag0ou56lh.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\0bg0ioj4zh-yiodnjoszm.gz
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\x3kz4n85x6-neicxq5vii.gz
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\4k5tyz3lhh-neicxq5vii.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\jaysdqc62g-qe23mgxr71.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\m6r8qxublb-flveird317.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\fmgpzt97qz-thhw8cz9wu.gz
@@ -3233,9 +3226,6 @@ C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\tn2lxuj2i0-tjcz0u77k5.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\1kvan7auqm-tptq2av103.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\91lszt0r14-lfu7j35m59.gz
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\tr2qltncco-c83sys1ah9.gz
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\ckbl96vx7c-k9dp2iqf4i.gz
-C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\vb80gn5y7w-n1nxxkzl3a.gz
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\staticwebassets.development.json
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\staticwebassets.build.endpoints.json
@@ -3250,3 +3240,15 @@ C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\refint\MonopolyHTLEdition.dll
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\MonopolyHTLEdition.pdb
 C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\ref\MonopolyHTLEdition.dll
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.c6zsmyxcgz.pdb
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.193pg2fvnk.wasm
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.c6zsmyxcgz.pdb.gz
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\bin\Debug\net9.0\wwwroot\_framework\MonopolyHTLEdition.193pg2fvnk.wasm.gz
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\scopedcss\Pages\Game.razor.rz.scp.css
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\scopedcss\Pages\Login.razor.rz.scp.css
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\6jrg8h92vi-hbmeghj40f.gz
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\x3kz4n85x6-gg7r4p7rce.gz
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\4k5tyz3lhh-gg7r4p7rce.gz
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\tr2qltncco-193pg2fvnk.gz
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\ckbl96vx7c-c6zsmyxcgz.gz
+C:\Users\Leonard\RiderProjects\Monopoly_Ryzer\MonopolyHTLEdition\obj\Debug\net9.0\compressed\vb80gn5y7w-mxzi41unk9.gz
