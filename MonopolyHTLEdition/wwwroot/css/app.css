@@ -120,10 +120,14 @@ h3 {
 .row {
     text-align: center;
 }
-header {
+.gameHeader {
     display: flex;
+    width: 100%;
+    justify-content: center;
     align-items: center;
 }
 .logo {
     align-self: center;
+    height: 100px;
+    
 }

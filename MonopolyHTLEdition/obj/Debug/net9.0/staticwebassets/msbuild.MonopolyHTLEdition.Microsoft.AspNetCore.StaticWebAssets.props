@@ -12,8 +12,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>7gdkd1s2rp</Fingerprint>
-      <Integrity>F5I3NmYgan8EwWmklwTLzpTtoOKX6T1p5kjSBAY9Pko=</Integrity>
+      <Fingerprint>hbmeghj40f</Fingerprint>
+      <Integrity>fYwMYrYTDh1PkSdk8/Kj9pPaQ2VSExAKxUMXijGBTnw=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\app.css'))</OriginalItemSpec>
@@ -966,8 +966,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ApplicationBundle</AssetTraitValue>
-      <Fingerprint>neicxq5vii</Fingerprint>
-      <Integrity>L2GqLa1+4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=</Integrity>
+      <Fingerprint>jcuukx0bbe</Fingerprint>
+      <Integrity>3ZIaO/oRavPnj/Kt9a1KXWdripmrF90fhW9pk6RCQfw=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MonopolyHTLEdition.styles.css'))</OriginalItemSpec>
