@@ -36,10 +36,6 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Leonard/RiderProjects/Monopoly_Ryzer/MonopolyHTLEdition/Pages/MonopolyGame.razor]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9ub3BvbHlHYW1lLnJhem9y
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Users/Leonard/RiderProjects/Monopoly_Ryzer/MonopolyHTLEdition/Pages/MonopolyHistory.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9ub3BvbHlIaXN0b3J5LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
@@ -55,3 +51,7 @@ build_metadata.AdditionalFiles.CssScope = b-cej1oofwmm
 [C:/Users/Leonard/RiderProjects/Monopoly_Ryzer/MonopolyHTLEdition/Layout/NavMenu.razor]
 build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-7ynjinl6wb
+
+[C:/Users/Leonard/RiderProjects/Monopoly_Ryzer/MonopolyHTLEdition/Pages/Game.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcR2FtZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-5ckilt5adu

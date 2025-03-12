@@ -60,6 +60,18 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"tzis82zks4"},{"Name":"integrity","Value":"sha256-Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ="},{"Name":"label","Value":"image/FieldHTL/dorianHaus-Billig.png"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"963120"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 13:08:09 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="image/FieldHTL/monopoly_Los.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\FieldHTL\monopoly_Los.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-gAY0LLFdNErP0gV9P6OFMPlsYfF5BG7diZB5oVq6GMY="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"7487"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022gAY0LLFdNErP0gV9P6OFMPlsYfF5BG7diZB5oVq6GMY=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 13:40:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="image/FieldHTL/monopoly_Los.kj4iqegjom.jpg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\FieldHTL\monopoly_Los.jpg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kj4iqegjom"},{"Name":"integrity","Value":"sha256-gAY0LLFdNErP0gV9P6OFMPlsYfF5BG7diZB5oVq6GMY="},{"Name":"label","Value":"image/FieldHTL/monopoly_Los.jpg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7487"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022gAY0LLFdNErP0gV9P6OFMPlsYfF5BG7diZB5oVq6GMY=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 13:40:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="image/LookedInAlien.fwugv8t0l4.jpg">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\LookedInAlien.jpg'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
@@ -636,17 +648,17 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"no0ogadjdv"},{"Name":"integrity","Value":"sha256-id7e7bZYDsmy17LHLyoQu0iWzrDjryPIKJbAQiqVg\u002Bk="},{"Name":"label","Value":"lib/bootstrap/dist/js/bootstrap.js"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"149895"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022id7e7bZYDsmy17LHLyoQu0iWzrDjryPIKJbAQiqVg\u002Bk=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 13:08:09 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="MonopolyHTLEdition.neicxq5vii.styles.css">
+    <StaticWebAssetEndpoint Include="MonopolyHTLEdition.3mcp02k4m8.styles.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MonopolyHTLEdition.styles.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"neicxq5vii"},{"Name":"integrity","Value":"sha256-L2GqLa1\u002B4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="},{"Name":"label","Value":"MonopolyHTLEdition.styles.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3770"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022L2GqLa1\u002B4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 13:08:08 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"3mcp02k4m8"},{"Name":"integrity","Value":"sha256-5WsczzekT4vfiCsi3eFT/adCdy6MK5YDMOsIu4s07do="},{"Name":"label","Value":"MonopolyHTLEdition.styles.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3896"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225WsczzekT4vfiCsi3eFT/adCdy6MK5YDMOsIu4s07do=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 14:09:44 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="MonopolyHTLEdition.styles.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MonopolyHTLEdition.styles.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-L2GqLa1\u002B4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3770"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022L2GqLa1\u002B4WkrikUTE3or8NMJV5jsNZx4PVZKUYxv3TA=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 13:08:08 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-5WsczzekT4vfiCsi3eFT/adCdy6MK5YDMOsIu4s07do="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3896"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00225WsczzekT4vfiCsi3eFT/adCdy6MK5YDMOsIu4s07do=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Mar 2025 14:09:44 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="sample-data/weather.iag0ou56lh.json">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\sample-data\weather.json'))</AssetFile>
