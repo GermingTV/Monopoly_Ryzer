@@ -12,8 +12,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>3sfbn8frxh</Fingerprint>
-      <Integrity>XZTdngluzHWZ8ztd/0e4/D39dSxt2Y0KJFerXf1q+Y8=</Integrity>
+      <Fingerprint>7gdkd1s2rp</Fingerprint>
+      <Integrity>F5I3NmYgan8EwWmklwTLzpTtoOKX6T1p5kjSBAY9Pko=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\app.css'))</OriginalItemSpec>
@@ -108,23 +108,23 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\LookedInAlien.jpg'))</OriginalItemSpec>
     </StaticWebAsset>
-    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\MonopolyCover.png'))">
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\MonopolyLogo.png'))">
       <SourceType>Package</SourceType>
       <SourceId>MonopolyHTLEdition</SourceId>
       <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
       <BasePath>/</BasePath>
-      <RelativePath>image/MonopolyCover.png</RelativePath>
+      <RelativePath>image/MonopolyLogo.png</RelativePath>
       <AssetKind>All</AssetKind>
       <AssetMode>All</AssetMode>
       <AssetRole>Primary</AssetRole>
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>nvel7qfbiz</Fingerprint>
-      <Integrity>bQKcVdi+Q2S4B9baxOFCUOFDurYm9UxpGbawW50neTI=</Integrity>
+      <Fingerprint>snq1rnwbg1</Fingerprint>
+      <Integrity>OLRs1ylGRxJhnBs1qLOsdGvyGDvNa2jUqAgOG4EUCQM=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
-      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\MonopolyCover.png'))</OriginalItemSpec>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\MonopolyLogo.png'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\SkibbidyToilet.jpg'))">
       <SourceType>Package</SourceType>
