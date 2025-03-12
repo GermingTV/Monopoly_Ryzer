@@ -1,7 +1,11 @@
 {
   "mainAssemblyName": "MonopolyHTLEdition",
   "resources": {
+<<<<<<< HEAD
     "hash": "sha256-IjCjN9R2yqcm3ofwywHEl2iQmDAGs2uIaXpq9fEpWaM=",
+=======
+    "hash": "sha256-liQc1aljMXnYn6qv5jeZ6J9bhCWeYy3h485xDcTwy9c=",
+>>>>>>> origin/master
     "fingerprinting": {
       "Microsoft.AspNetCore.Authorization.qe23mgxr71.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.flveird317.wasm": "Microsoft.AspNetCore.Components.wasm",
@@ -195,23 +199,28 @@
       "netstandard.hb3h2rr8mk.wasm": "netstandard.wasm",
       "System.Private.CoreLib.fk089ohxy8.wasm": "System.Private.CoreLib.wasm",
       "dotnet.js": "dotnet.js",
-      "dotnet.native.8bti36lthm.js": "dotnet.native.js",
-      "dotnet.native.tr0cyonrwt.wasm": "dotnet.native.wasm",
-      "dotnet.runtime.tsg4gsv2hg.js": "dotnet.runtime.js",
+      "dotnet.native.hmanx9razn.js": "dotnet.native.js",
+      "dotnet.native.p4lwlf2bu1.wasm": "dotnet.native.wasm",
+      "dotnet.runtime.o8gq1i8bk6.js": "dotnet.runtime.js",
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
+<<<<<<< HEAD
       "MonopolyHTLEdition.otfovtnvi5.wasm": "MonopolyHTLEdition.wasm",
       "MonopolyHTLEdition.bihy39p8fa.pdb": "MonopolyHTLEdition.pdb"
+=======
+      "MonopolyHTLEdition.9oqidi9vof.wasm": "MonopolyHTLEdition.wasm",
+      "MonopolyHTLEdition.txn623zvl3.pdb": "MonopolyHTLEdition.pdb"
+>>>>>>> origin/master
     },
     "jsModuleNative": {
-      "dotnet.native.8bti36lthm.js": "sha256-HFADmT26AarHu4tMjFaTPxINmQjBJGtdPN+CKjtNMFE="
+      "dotnet.native.hmanx9razn.js": "sha256-d7UNSArplVrX3arY2Kmhxp1wN79ng8hLqIBrkiQ9Gbo="
     },
     "jsModuleRuntime": {
-      "dotnet.runtime.tsg4gsv2hg.js": "sha256-82FoDmY+LsehdN2u8aSGEutGEKXJHcYaSX/3zptbsCw="
+      "dotnet.runtime.o8gq1i8bk6.js": "sha256-uD1t4tsPtmIHsx30SC4OztehGGaHVDksFD38rL2e3P4="
     },
     "wasmNative": {
-      "dotnet.native.tr0cyonrwt.wasm": "sha256-F3/BArijJUydqmwcdWeW3LYyYHBRSu2+pyy8GL1jTV0="
+      "dotnet.native.p4lwlf2bu1.wasm": "sha256-+eNtxSEiakcWrx6VoLGcDvqDWS3/kWe0AtiYmQFwe7E="
     },
     "icu": {
       "icudt_CJK.tjcz0u77k5.dat": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -412,10 +421,17 @@
       "WindowsBase.377bly7twj.wasm": "sha256-0VmBdMjdc0nZGHDSfaGirT6y3mJTM0qx8eqCUC/rpiE=",
       "mscorlib.o0184ey5ia.wasm": "sha256-2GxNKZQJVJvYMUxSTuXa5V2qxawSMMHZtwG33SKVCZU=",
       "netstandard.hb3h2rr8mk.wasm": "sha256-DWn9+RH/ElZQ6imlYqVwZvir1KTzNwY18AzGmnyiymU=",
+<<<<<<< HEAD
       "MonopolyHTLEdition.otfovtnvi5.wasm": "sha256-HKl6l7PGIH4YaeWa1lnWyv9W7G5H+MlC0AADaYRDcEU="
     },
     "pdb": {
       "MonopolyHTLEdition.bihy39p8fa.pdb": "sha256-3TtJvA3/kAT1ksMI7vSEiY+xekyqh/Cve7atZGxfcCw="
+=======
+      "MonopolyHTLEdition.9oqidi9vof.wasm": "sha256-iVwPFCiwCQNRkHhog8wCAhbFmUN5hmCISivj6AktZdI="
+    },
+    "pdb": {
+      "MonopolyHTLEdition.txn623zvl3.pdb": "sha256-TyPefJDIkdauoaFiZ5sKj5PnKNBeNPY7bzJKJxHrM+M="
+>>>>>>> origin/master
     }
   },
   "cacheBootResources": true,
