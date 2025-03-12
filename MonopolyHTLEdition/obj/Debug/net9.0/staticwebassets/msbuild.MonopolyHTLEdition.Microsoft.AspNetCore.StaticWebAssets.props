@@ -12,8 +12,13 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
+<<<<<<< HEAD
       <Fingerprint>hbmeghj40f</Fingerprint>
       <Integrity>fYwMYrYTDh1PkSdk8/Kj9pPaQ2VSExAKxUMXijGBTnw=</Integrity>
+=======
+      <Fingerprint>8b1uf25zhm</Fingerprint>
+      <Integrity>3NadihmQm9rzGgW/iNBsPeDkmuPM/n0GGkGY56xm2ns=</Integrity>
+>>>>>>> github/master
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\app.css'))</OriginalItemSpec>
