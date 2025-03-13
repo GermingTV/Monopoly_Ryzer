@@ -25,8 +25,16 @@
       "PackagePath": "staticwebassets\\image\\Drake.jpg"
     },
     {
+      "Id": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\Los.png",
+      "PackagePath": "staticwebassets\\image\\FieldHTL\\Los.png"
+    },
+    {
       "Id": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\dorianHaus-Billig.png",
       "PackagePath": "staticwebassets\\image\\FieldHTL\\dorianHaus-Billig.png"
+    },
+    {
+      "Id": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\monopoly_Los.jpg",
+      "PackagePath": "staticwebassets\\image\\FieldHTL\\monopoly_Los.jpg"
     },
     {
       "Id": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\LookedInAlien.jpg",
