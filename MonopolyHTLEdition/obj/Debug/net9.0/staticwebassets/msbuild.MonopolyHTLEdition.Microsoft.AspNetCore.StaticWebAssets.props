@@ -72,6 +72,24 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\Drake.jpg'))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\FieldHTL\DorianHaus.png'))">
+      <SourceType>Package</SourceType>
+      <SourceId>MonopolyHTLEdition</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>/</BasePath>
+      <RelativePath>image/FieldHTL/DorianHaus.png</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>5xekb8al72</Fingerprint>
+      <Integrity>d4yReU6mKpLsL4oSNs7xGj2wfau1QJQmQh7YGptKI7I=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\FieldHTL\DorianHaus.png'))</OriginalItemSpec>
+    </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\FieldHTL\dorianHaus-Billig.png'))">
       <SourceType>Package</SourceType>
       <SourceId>MonopolyHTLEdition</SourceId>
@@ -84,8 +102,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>tzis82zks4</Fingerprint>
-      <Integrity>Kc8O6R9pvl1jFjxgr55B3tRZr/hwwLy0nO1yXUAtmOQ=</Integrity>
+      <Fingerprint>501d54bxom</Fingerprint>
+      <Integrity>VeuPg0jlvdlvUKT+n8T2Rz5EM5f/LOAWC2N/4salA7Q=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\image\FieldHTL\dorianHaus-Billig.png'))</OriginalItemSpec>
@@ -1002,8 +1020,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ApplicationBundle</AssetTraitValue>
-      <Fingerprint>gg7r4p7rce</Fingerprint>
-      <Integrity>gOldH825fGjipN/P2CMgwHJvP8vMLtO4yNEqFbF+n9Y=</Integrity>
+      <Fingerprint>fd09ejogkw</Fingerprint>
+      <Integrity>I+SIrj0jarNXucux5X8l6PCKhnyQ+Xhi2bgx/yj5wNQ=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MonopolyHTLEdition.styles.css'))</OriginalItemSpec>

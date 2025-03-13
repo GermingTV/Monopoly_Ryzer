@@ -1,5 +1,13 @@
-#Los[b-5ckilt5adu]{
-    background-image: url("image/FieldHTL/Los.png");   
+.Field[b-5ckilt5adu]{
     width: 150px;
     height: 150px;
+}
+
+#Los[b-5ckilt5adu]{
+    background-image: url("image/FieldHTL/Los.png");
+}
+
+#DorianHaus[b-5ckilt5adu]{
+    
+    background-image: url("image/FieldHTL/DorianHaus.png");
 }

@@ -1,5 +1,12 @@
-#Los{
-    background-image: url("image/FieldHTL/Los.png");   
+.Field{
     width: 150px;
     height: 150px;
+}
+
+#Los{
+    background-image: url("image/FieldHTL/Los.png");
+}
+
+#DorianHaus{
+    background-image: url("image/FieldHTL/DorianHaus.png");
 }

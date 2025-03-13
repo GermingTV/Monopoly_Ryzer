@@ -25,6 +25,10 @@
       "PackagePath": "staticwebassets\\image\\Drake.jpg"
     },
     {
+      "Id": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\DorianHaus.png",
+      "PackagePath": "staticwebassets\\image\\FieldHTL\\DorianHaus.png"
+    },
+    {
       "Id": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\wwwroot\\image\\FieldHTL\\Los.png",
       "PackagePath": "staticwebassets\\image\\FieldHTL\\Los.png"
     },
