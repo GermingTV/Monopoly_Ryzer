@@ -1,4 +1,13 @@
-.nigga {
+.wrapper {
     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+article {
+    display: flex;
+    width: 50%;
     flex-direction: column;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
 }
