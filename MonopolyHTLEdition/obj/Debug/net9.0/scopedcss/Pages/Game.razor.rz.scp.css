@@ -1,6 +1,7 @@
-.Field[b-5ckilt5adu]{
+.fixed[b-5ckilt5adu]{
     width: 150px;
     height: 150px;
+    border: 1px solid black;
 }
 
 #Los[b-5ckilt5adu]{
@@ -8,6 +9,9 @@
 }
 
 #DorianHaus[b-5ckilt5adu]{
-    
     background-image: url("image/FieldHTL/DorianHaus.png");
+}
+
+#Gemeinschaftsfeld[b-5ckilt5adu]{
+    
 }

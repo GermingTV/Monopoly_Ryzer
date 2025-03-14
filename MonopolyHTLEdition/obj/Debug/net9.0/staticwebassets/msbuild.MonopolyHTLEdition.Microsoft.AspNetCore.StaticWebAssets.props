@@ -1020,8 +1020,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName>ScopedCss</AssetTraitName>
       <AssetTraitValue>ApplicationBundle</AssetTraitValue>
-      <Fingerprint>fd09ejogkw</Fingerprint>
-      <Integrity>I+SIrj0jarNXucux5X8l6PCKhnyQ+Xhi2bgx/yj5wNQ=</Integrity>
+      <Fingerprint>el5av3by4h</Fingerprint>
+      <Integrity>0tUT52I5344MT7WP2eDcHfhpzIRANlooWVNZM3iSmmM=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MonopolyHTLEdition.styles.css'))</OriginalItemSpec>
