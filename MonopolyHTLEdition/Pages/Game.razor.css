@@ -2,26 +2,29 @@
     zoom: 50%;
 }
 
-
-
 .container-fluid{
-    width: 1660px;
-    height: 1660px;
+    width: 1655px;
+    height: 1650px;
     border: 1px solid green;
-    
+    padding: 0px !important;
     <!--Als Backgroundimmage kommt das mittlerre bild -->
+}
+
+.row{
+    margin: 0px;
 }
 
 .text{
    width: 150px;
     height: 41px;
+    padding: 7px;
+    color: black;
+    font-size: 20px;
 }
 
 .Picture{
-    width: 148px;
-    height: 107px;
-    border: 1px solid red;
-    
+    width: 150px;
+    height: 109px;
 }
 
 #placeholder{
@@ -41,8 +44,12 @@
 
 #DorianHaus{
     background-color: #9A3900;
-
 }
+#PicDorian{
+    background-image: url("image/FieldHTL/dorianHaus-Billig.png");
+}
+
+
 
 
 #Gemeinschaftsfeld{
