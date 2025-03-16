@@ -1,22 +1,38 @@
+#my{
+    zoom: 50%;
+}
+
+
+
 .container-fluid{
     width: 1660px;
     height: 1660px;
     border: 1px solid green;
     
-    <!--
-    Als Backgroundimmage kommt das mitlerre bild
-    -->
+    <!--Als Backgroundimmage kommt das mittlerre bild -->
+}
+
+.text{
+   width: 150px;
+    height: 41px;
+}
+
+.Picture{
+    width: 148px;
+    height: 107px;
+    border: 1px solid red;
+    
 }
 
 #placeholder{
-    border: 0px solid white;
-    
+    border: 0px solid white !important;
 }
 
 .col-fluid{
     width: 150px;
     height: 150px;
     border: 1px solid black;
+    padding: 0px !important;
 }
 
 #Los{
@@ -24,8 +40,10 @@
 }
 
 #DorianHaus{
-    background-image: url("image/FieldHTL/DorianHaus.png");
+    background-color: #9A3900;
+
 }
+
 
 #Gemeinschaftsfeld{
     

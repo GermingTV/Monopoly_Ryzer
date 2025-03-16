@@ -1,22 +1,35 @@
+#my[b-5ckilt5adu]{
+    zoom: 50%;
+}
 .container-fluid[b-5ckilt5adu]{
     width: 1660px;
     height: 1660px;
     border: 1px solid green;
     
-    <!--
-    Als Backgroundimmage kommt das mitlerre bild
-    -->
+    <!--Als Backgroundimmage kommt das mittlerre bild -->
+}
+
+.text[b-5ckilt5adu]{
+   width: 150px;
+    height: 41px;
+}
+
+.Picture[b-5ckilt5adu]{
+    width: 148px;
+    height: 107px;
+    border: 1px solid red;
+    
 }
 
 #placeholder[b-5ckilt5adu]{
-    border: 0px solid white;
-    
+    border: 0px solid white !important;
 }
 
 .col-fluid[b-5ckilt5adu]{
     width: 150px;
     height: 150px;
     border: 1px solid black;
+    padding: 0px !important;
 }
 
 #Los[b-5ckilt5adu]{
@@ -24,8 +37,10 @@
 }
 
 #DorianHaus[b-5ckilt5adu]{
-    background-image: url("image/FieldHTL/DorianHaus.png");
+    background-color: #9A3900;
+
 }
+
 
 #Gemeinschaftsfeld[b-5ckilt5adu]{
     
