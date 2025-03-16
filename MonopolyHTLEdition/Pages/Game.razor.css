@@ -1,7 +1,16 @@
 .container-fluid{
-    width: 1653px;
-    height: 1653px;
+    width: 1660px;
+    height: 1660px;
     border: 1px solid green;
+    
+    <!--
+    Als Backgroundimmage kommt das mitlerre bild
+    -->
+}
+
+#placeholder{
+    border: 0px solid white;
+    
 }
 
 .col-fluid{
