@@ -672,17 +672,17 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"no0ogadjdv"},{"Name":"integrity","Value":"sha256-id7e7bZYDsmy17LHLyoQu0iWzrDjryPIKJbAQiqVg\u002Bk="},{"Name":"label","Value":"lib/bootstrap/dist/js/bootstrap.js"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"149895"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022id7e7bZYDsmy17LHLyoQu0iWzrDjryPIKJbAQiqVg\u002Bk=\u0022"},{"Name":"Last-Modified","Value":"Tue, 11 Mar 2025 17:37:23 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="MonopolyHTLEdition.el5av3by4h.styles.css">
+    <StaticWebAssetEndpoint Include="MonopolyHTLEdition.cqilwmls7n.styles.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MonopolyHTLEdition.styles.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"el5av3by4h"},{"Name":"integrity","Value":"sha256-0tUT52I5344MT7WP2eDcHfhpzIRANlooWVNZM3iSmmM="},{"Name":"label","Value":"MonopolyHTLEdition.styles.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4232"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00220tUT52I5344MT7WP2eDcHfhpzIRANlooWVNZM3iSmmM=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Mar 2025 20:10:36 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"cqilwmls7n"},{"Name":"integrity","Value":"sha256-7CWU2T\u002BdT1fb5nOpUCZtHeGJ2F9xqr/SmqFviHJ1flI="},{"Name":"label","Value":"MonopolyHTLEdition.styles.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"4234"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00227CWU2T\u002BdT1fb5nOpUCZtHeGJ2F9xqr/SmqFviHJ1flI=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Mar 2025 21:57:27 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="MonopolyHTLEdition.styles.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\MonopolyHTLEdition.styles.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-0tUT52I5344MT7WP2eDcHfhpzIRANlooWVNZM3iSmmM="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4232"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00220tUT52I5344MT7WP2eDcHfhpzIRANlooWVNZM3iSmmM=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Mar 2025 20:10:36 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-7CWU2T\u002BdT1fb5nOpUCZtHeGJ2F9xqr/SmqFviHJ1flI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"4234"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00227CWU2T\u002BdT1fb5nOpUCZtHeGJ2F9xqr/SmqFviHJ1flI=\u0022"},{"Name":"Last-Modified","Value":"Fri, 14 Mar 2025 21:57:27 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="sample-data/weather.iag0ou56lh.json">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\sample-data\weather.json'))</AssetFile>

@@ -1,4 +1,10 @@
-.fixed[b-5ckilt5adu]{
+.container-fluid[b-5ckilt5adu]{
+    width: 1653px;
+    height: 1653px;
+    border: 1px solid green;
+}
+
+.col-fluid[b-5ckilt5adu]{
     width: 150px;
     height: 150px;
     border: 1px solid black;

@@ -1,4 +1,10 @@
-.fixed{
+.container-fluid{
+    width: 1653px;
+    height: 1653px;
+    border: 1px solid green;
+}
+
+.col-fluid{
     width: 150px;
     height: 150px;
     border: 1px solid black;
