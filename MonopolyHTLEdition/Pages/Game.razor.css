@@ -34,11 +34,29 @@
     -o-transform: rotate(90deg);
     -ms-transform: rotate(90deg);
     transform: rotate(90deg);
+    
+    border: 1px solid red;
+}
+
+.text3{
+    width: 150px;
+    height: 41px;
+    padding: 7px;
+    color: black;
+    font-size: 17px;
+
+    -webkit-transform: rotate(270deg);
+    -moz-transform: rotate(270deg);
+    -o-transform: rotate(270deg);
+    -ms-transform: rotate(270deg);
+    transform: rotate(270deg);
 }
 
 .Picture{
     width: 150px;
     height: 109px;
+    border: 1px solid blue;
+
 }
 
 #placeholder{
