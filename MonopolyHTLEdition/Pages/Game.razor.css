@@ -1,4 +1,4 @@
-#game {
+.my{
     zoom: 50%;
 }
 
@@ -45,10 +45,16 @@
 #DorianHaus{
     background-color: #864e1f;
 }
-#DickPicDorian{
+#PicDorian{
     background-image: url("image/FieldHTL/dorianHaus-Billig.png");
 }
 
+#FinnHaus{
+    background-color: #3a5a97;
+}
+#PicFinn{
+    background-image: url("image/FieldHTL/FinnHaus-Teuer.png");
+}
 
 /*
 Monopoly Farben

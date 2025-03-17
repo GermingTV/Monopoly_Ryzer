@@ -1,4 +1,4 @@
-#game[b-5ckilt5adu] {
+.my[b-5ckilt5adu]{
     zoom: 50%;
 }
 
@@ -49,6 +49,12 @@
     background-image: url("image/FieldHTL/dorianHaus-Billig.png");
 }
 
+#FinnHaus[b-5ckilt5adu]{
+    background-color: #3a5a97;
+}
+#PicFinn[b-5ckilt5adu]{
+    background-image: url("image/FieldHTL/FinnHaus-Teuer.png");
+}
 
 /*
 Monopoly Farben
