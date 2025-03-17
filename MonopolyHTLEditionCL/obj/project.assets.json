@@ -8,19 +8,20 @@
     "net9.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Leonard\\.nuget\\packages\\": {}
+    "C:\\Users\\Dori\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
+      "projectUniqueName": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
       "projectName": "MonopolyHTLEditionCL",
-      "projectPath": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
-      "packagesPath": "C:\\Users\\Leonard\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Leonard\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\obj\\",
+      "projectPath": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
+      "packagesPath": "C:\\Users\\Dori\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\obj\\",
       "projectStyle": "PackageReference",
+      "UsingMicrosoftNETSdk": false,
       "configFilePaths": [
-        "C:\\Users\\Leonard\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Dori\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -42,7 +43,7 @@
       "restoreAuditProperties": {
         "enableAudit": "true",
         "auditLevel": "low",
-        "auditMode": "direct"
+        "auditMode": "all"
       }
     },
     "frameworks": {
@@ -64,7 +65,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Users\\Leonard\\.dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\Dori\\.dotnet\\sdk\\9.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
