@@ -1,10 +1,10 @@
-#my{
+#game {
     zoom: 50%;
 }
 
 .container-fluid{
-    width: 1655px;
-    height: 1650px;
+    width: 1656px;
+    height: 1656px;
     border: 1px solid green;
     padding: 0px !important;
     <!--Als Backgroundimmage kommt das mittlerre bild -->

@@ -57,13 +57,13 @@ main[b-cej1oofwmm] {
 }
 /* /Pages/Anleitung.razor.rz.scp.css */
 /* /Pages/Game.razor.rz.scp.css */
-#my[b-5ckilt5adu]{
+#game[b-5ckilt5adu] {
     zoom: 50%;
 }
 
 .container-fluid[b-5ckilt5adu]{
-    width: 1655px;
-    height: 1650px;
+    width: 1656px;
+    height: 1656px;
     border: 1px solid green;
     padding: 0px !important;
     <!--Als Backgroundimmage kommt das mittlerre bild -->
@@ -104,7 +104,7 @@ main[b-cej1oofwmm] {
 #DorianHaus[b-5ckilt5adu]{
     background-color: #864e1f;
 }
-#DickPicDorian[b-5ckilt5adu]{
+#PicDorian[b-5ckilt5adu]{
     background-image: url("image/FieldHTL/dorianHaus-Billig.png");
 }
 

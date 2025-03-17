@@ -3,13 +3,13 @@
   "ManifestType": "Build",
   "Endpoints": [
     {
-      "Route": "MonopolyHTLEdition.5kcnmyvmll.styles.css",
+      "Route": "MonopolyHTLEdition.jk816zbk6o.styles.css",
       "AssetFile": "MonopolyHTLEdition.styles.css.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000957854406"
+          "Quality": "0.000962463908"
         }
       ],
       "ResponseHeaders": [
@@ -27,7 +27,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1043"
+          "Value": "1038"
         },
         {
           "Name": "Content-Type",
@@ -35,15 +35,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"zEFfaISS79o3wqc+e+UiW/uSPshBNiOkpmyOZwv7dFU=\""
+          "Value": "\"ZHFBThkDRsdOH9pZj+VQzm7UeA+6vu0Zc7/MBQS/Jg0=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M=\""
+          "Value": "W/\"XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:17:12 GMT"
         },
         {
           "Name": "Vary",
@@ -53,11 +53,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "5kcnmyvmll"
+          "Value": "jk816zbk6o"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M="
+          "Value": "sha256-XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8="
         },
         {
           "Name": "label",
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.5kcnmyvmll.styles.css",
+      "Route": "MonopolyHTLEdition.jk816zbk6o.styles.css",
       "AssetFile": "MonopolyHTLEdition.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -80,7 +80,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2753"
+          "Value": "2752"
         },
         {
           "Name": "Content-Type",
@@ -88,21 +88,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M=\""
+          "Value": "\"XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:17:12 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "5kcnmyvmll"
+          "Value": "jk816zbk6o"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M="
+          "Value": "sha256-XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8="
         },
         {
           "Name": "label",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "Route": "MonopolyHTLEdition.5kcnmyvmll.styles.css.gz",
+      "Route": "MonopolyHTLEdition.jk816zbk6o.styles.css.gz",
       "AssetFile": "MonopolyHTLEdition.styles.css.gz",
       "Selectors": [],
       "ResponseHeaders": [
@@ -129,7 +129,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1043"
+          "Value": "1038"
         },
         {
           "Name": "Content-Type",
@@ -137,11 +137,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"zEFfaISS79o3wqc+e+UiW/uSPshBNiOkpmyOZwv7dFU=\""
+          "Value": "\"ZHFBThkDRsdOH9pZj+VQzm7UeA+6vu0Zc7/MBQS/Jg0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:17:12 GMT"
         },
         {
           "Name": "Vary",
@@ -151,11 +151,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "5kcnmyvmll"
+          "Value": "jk816zbk6o"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-zEFfaISS79o3wqc+e+UiW/uSPshBNiOkpmyOZwv7dFU="
+          "Value": "sha256-ZHFBThkDRsdOH9pZj+VQzm7UeA+6vu0Zc7/MBQS/Jg0="
         },
         {
           "Name": "label",
@@ -170,7 +170,7 @@
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000957854406"
+          "Quality": "0.000962463908"
         }
       ],
       "ResponseHeaders": [
@@ -188,7 +188,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1043"
+          "Value": "1038"
         },
         {
           "Name": "Content-Type",
@@ -196,15 +196,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"zEFfaISS79o3wqc+e+UiW/uSPshBNiOkpmyOZwv7dFU=\""
+          "Value": "\"ZHFBThkDRsdOH9pZj+VQzm7UeA+6vu0Zc7/MBQS/Jg0=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M=\""
+          "Value": "W/\"XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:17:12 GMT"
         },
         {
           "Name": "Vary",
@@ -214,7 +214,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M="
+          "Value": "sha256-XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8="
         }
       ]
     },
@@ -233,7 +233,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2753"
+          "Value": "2752"
         },
         {
           "Name": "Content-Type",
@@ -241,17 +241,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M=\""
+          "Value": "\"XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:17:12 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-Va0jX39tratsz+biAzW0v4ifEkORmW4ItuDZ0LL8K1M="
+          "Value": "sha256-XTzYu86RyfjkFLy1ae7vLnpLhRc6+e4SriKRzziQIL8="
         }
       ]
     },
@@ -274,7 +274,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1043"
+          "Value": "1038"
         },
         {
           "Name": "Content-Type",
@@ -282,11 +282,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"zEFfaISS79o3wqc+e+UiW/uSPshBNiOkpmyOZwv7dFU=\""
+          "Value": "\"ZHFBThkDRsdOH9pZj+VQzm7UeA+6vu0Zc7/MBQS/Jg0=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:17:12 GMT"
         },
         {
           "Name": "Vary",
@@ -296,7 +296,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-zEFfaISS79o3wqc+e+UiW/uSPshBNiOkpmyOZwv7dFU="
+          "Value": "sha256-ZHFBThkDRsdOH9pZj+VQzm7UeA+6vu0Zc7/MBQS/Jg0="
         }
       ]
     },
@@ -8347,8 +8347,8 @@
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.nnig1lranu.pdb",
-      "AssetFile": "_framework/MonopolyHTLEdition.nnig1lranu.pdb",
+      "Route": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb",
+      "AssetFile": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8361,7 +8361,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "25032"
+          "Value": "25036"
         },
         {
           "Name": "Content-Type",
@@ -8369,21 +8369,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks=\""
+          "Value": "\"haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:51 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:45 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "nnig1lranu"
+          "Value": "lckumbgg4c"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks="
+          "Value": "sha256-haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM="
         },
         {
           "Name": "label",
@@ -8392,13 +8392,13 @@
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.nnig1lranu.pdb",
-      "AssetFile": "_framework/MonopolyHTLEdition.nnig1lranu.pdb.gz",
+      "Route": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb",
+      "AssetFile": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000053616428"
+          "Quality": "0.000053604932"
         }
       ],
       "ResponseHeaders": [
@@ -8416,7 +8416,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "18650"
+          "Value": "18654"
         },
         {
           "Name": "Content-Type",
@@ -8424,15 +8424,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"GfRgMSv6nfbb3f/l4v8OW4RxGr95bTPTaIp7Ugtfeg0=\""
+          "Value": "\"HS+bqtHFe5h08h65r97+vidsBKOo1TJCDiFiZki4rP8=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks=\""
+          "Value": "W/\"haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8442,11 +8442,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "nnig1lranu"
+          "Value": "lckumbgg4c"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks="
+          "Value": "sha256-haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM="
         },
         {
           "Name": "label",
@@ -8455,8 +8455,8 @@
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.nnig1lranu.pdb.gz",
-      "AssetFile": "_framework/MonopolyHTLEdition.nnig1lranu.pdb.gz",
+      "Route": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb.gz",
+      "AssetFile": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8473,7 +8473,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "18650"
+          "Value": "18654"
         },
         {
           "Name": "Content-Type",
@@ -8481,11 +8481,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"GfRgMSv6nfbb3f/l4v8OW4RxGr95bTPTaIp7Ugtfeg0=\""
+          "Value": "\"HS+bqtHFe5h08h65r97+vidsBKOo1TJCDiFiZki4rP8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8495,11 +8495,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "nnig1lranu"
+          "Value": "lckumbgg4c"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-GfRgMSv6nfbb3f/l4v8OW4RxGr95bTPTaIp7Ugtfeg0="
+          "Value": "sha256-HS+bqtHFe5h08h65r97+vidsBKOo1TJCDiFiZki4rP8="
         },
         {
           "Name": "label",
@@ -8509,7 +8509,7 @@
     },
     {
       "Route": "_framework/MonopolyHTLEdition.pdb",
-      "AssetFile": "_framework/MonopolyHTLEdition.nnig1lranu.pdb",
+      "AssetFile": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8522,7 +8522,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "25032"
+          "Value": "25036"
         },
         {
           "Name": "Content-Type",
@@ -8530,28 +8530,28 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks=\""
+          "Value": "\"haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:51 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:45 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks="
+          "Value": "sha256-haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.pdb",
-      "AssetFile": "_framework/MonopolyHTLEdition.nnig1lranu.pdb.gz",
+      "AssetFile": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000053616428"
+          "Quality": "0.000053604932"
         }
       ],
       "ResponseHeaders": [
@@ -8569,7 +8569,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "18650"
+          "Value": "18654"
         },
         {
           "Name": "Content-Type",
@@ -8577,15 +8577,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"GfRgMSv6nfbb3f/l4v8OW4RxGr95bTPTaIp7Ugtfeg0=\""
+          "Value": "\"HS+bqtHFe5h08h65r97+vidsBKOo1TJCDiFiZki4rP8=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks=\""
+          "Value": "W/\"haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8595,13 +8595,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-cwfJaLscGjMwxTZPurAQjGwLwZgJywFkyFGr8t4bVks="
+          "Value": "sha256-haRH3tEWVo4xYGngO3GbUJTSJZV0SmAOZFoV4Pd9uqM="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.pdb.gz",
-      "AssetFile": "_framework/MonopolyHTLEdition.nnig1lranu.pdb.gz",
+      "AssetFile": "_framework/MonopolyHTLEdition.lckumbgg4c.pdb.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8618,7 +8618,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "18650"
+          "Value": "18654"
         },
         {
           "Name": "Content-Type",
@@ -8626,11 +8626,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"GfRgMSv6nfbb3f/l4v8OW4RxGr95bTPTaIp7Ugtfeg0=\""
+          "Value": "\"HS+bqtHFe5h08h65r97+vidsBKOo1TJCDiFiZki4rP8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8640,13 +8640,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-GfRgMSv6nfbb3f/l4v8OW4RxGr95bTPTaIp7Ugtfeg0="
+          "Value": "sha256-HS+bqtHFe5h08h65r97+vidsBKOo1TJCDiFiZki4rP8="
         }
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm",
-      "AssetFile": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm",
+      "Route": "_framework/MonopolyHTLEdition.t3mczk700s.wasm",
+      "AssetFile": "_framework/MonopolyHTLEdition.t3mczk700s.wasm",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8667,21 +8667,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I=\""
+          "Value": "\"F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:51 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:45 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "umfs91iwr2"
+          "Value": "t3mczk700s"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I="
+          "Value": "sha256-F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8="
         },
         {
           "Name": "label",
@@ -8690,13 +8690,13 @@
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm",
-      "AssetFile": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm.gz",
+      "Route": "_framework/MonopolyHTLEdition.t3mczk700s.wasm",
+      "AssetFile": "_framework/MonopolyHTLEdition.t3mczk700s.wasm.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000131319764"
+          "Quality": "0.000131147541"
         }
       ],
       "ResponseHeaders": [
@@ -8714,7 +8714,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "7614"
+          "Value": "7624"
         },
         {
           "Name": "Content-Type",
@@ -8722,15 +8722,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"rD+ts2eMRTSg0L9vOko2TJw6YFj6WFJkM7K3JWKE9Qc=\""
+          "Value": "\"7dwsye9OllTRA1gg9K2UGEYdOlY0u9mSd1y0O2gJbTI=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I=\""
+          "Value": "W/\"F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8740,11 +8740,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "umfs91iwr2"
+          "Value": "t3mczk700s"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I="
+          "Value": "sha256-F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8="
         },
         {
           "Name": "label",
@@ -8753,8 +8753,8 @@
       ]
     },
     {
-      "Route": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm.gz",
-      "AssetFile": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm.gz",
+      "Route": "_framework/MonopolyHTLEdition.t3mczk700s.wasm.gz",
+      "AssetFile": "_framework/MonopolyHTLEdition.t3mczk700s.wasm.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8771,7 +8771,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "7614"
+          "Value": "7624"
         },
         {
           "Name": "Content-Type",
@@ -8779,11 +8779,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"rD+ts2eMRTSg0L9vOko2TJw6YFj6WFJkM7K3JWKE9Qc=\""
+          "Value": "\"7dwsye9OllTRA1gg9K2UGEYdOlY0u9mSd1y0O2gJbTI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8793,11 +8793,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "umfs91iwr2"
+          "Value": "t3mczk700s"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-rD+ts2eMRTSg0L9vOko2TJw6YFj6WFJkM7K3JWKE9Qc="
+          "Value": "sha256-7dwsye9OllTRA1gg9K2UGEYdOlY0u9mSd1y0O2gJbTI="
         },
         {
           "Name": "label",
@@ -8807,7 +8807,7 @@
     },
     {
       "Route": "_framework/MonopolyHTLEdition.wasm",
-      "AssetFile": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm",
+      "AssetFile": "_framework/MonopolyHTLEdition.t3mczk700s.wasm",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8828,28 +8828,28 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I=\""
+          "Value": "\"F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:51 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:45 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I="
+          "Value": "sha256-F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.wasm",
-      "AssetFile": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm.gz",
+      "AssetFile": "_framework/MonopolyHTLEdition.t3mczk700s.wasm.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000131319764"
+          "Quality": "0.000131147541"
         }
       ],
       "ResponseHeaders": [
@@ -8867,7 +8867,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "7614"
+          "Value": "7624"
         },
         {
           "Name": "Content-Type",
@@ -8875,15 +8875,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"rD+ts2eMRTSg0L9vOko2TJw6YFj6WFJkM7K3JWKE9Qc=\""
+          "Value": "\"7dwsye9OllTRA1gg9K2UGEYdOlY0u9mSd1y0O2gJbTI=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I=\""
+          "Value": "W/\"F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8893,13 +8893,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-JqtvOwWlJb8PCtGt/lA6cqMWeyH0cRy+DyA6/utFb7I="
+          "Value": "sha256-F8K3oGRBui6Dxsxka+g5+YB3pvnZ5s+v2/oYL13B4+8="
         }
       ]
     },
     {
       "Route": "_framework/MonopolyHTLEdition.wasm.gz",
-      "AssetFile": "_framework/MonopolyHTLEdition.umfs91iwr2.wasm.gz",
+      "AssetFile": "_framework/MonopolyHTLEdition.t3mczk700s.wasm.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -8916,7 +8916,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "7614"
+          "Value": "7624"
         },
         {
           "Name": "Content-Type",
@@ -8924,11 +8924,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"rD+ts2eMRTSg0L9vOko2TJw6YFj6WFJkM7K3JWKE9Qc=\""
+          "Value": "\"7dwsye9OllTRA1gg9K2UGEYdOlY0u9mSd1y0O2gJbTI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         },
         {
           "Name": "Vary",
@@ -8938,7 +8938,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-rD+ts2eMRTSg0L9vOko2TJw6YFj6WFJkM7K3JWKE9Qc="
+          "Value": "sha256-7dwsye9OllTRA1gg9K2UGEYdOlY0u9mSd1y0O2gJbTI="
         }
       ]
     },
@@ -57241,17 +57241,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"0hSaEEC0B36tq+TY3Ww+ST5Aqi52u7SwXJ89y57j0Tw=\""
+          "Value": "\"om5oo40FiSWHgNuceyMm6ztwyGAPqTZM2ISiqeYV/+c=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 12:04:53 GMT"
+          "Value": "Mon, 17 Mar 2025 12:39:46 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-0hSaEEC0B36tq+TY3Ww+ST5Aqi52u7SwXJ89y57j0Tw="
+          "Value": "sha256-om5oo40FiSWHgNuceyMm6ztwyGAPqTZM2ISiqeYV/+c="
         }
       ]
     },
@@ -57262,7 +57262,7 @@
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000081155657"
+          "Quality": "0.000081162243"
         }
       ],
       "ResponseHeaders": [
@@ -57280,7 +57280,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12321"
+          "Value": "12320"
         },
         {
           "Name": "Content-Type",
@@ -57288,15 +57288,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8pgFSOr7UlfIYzvs02tfOQP4XEIvpiRgpVz+BpX2DZM=\""
+          "Value": "\"8kkz96RerlgEPM7ewdNct/FAYdKofkwbFRtqH6OnQgg=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"0hSaEEC0B36tq+TY3Ww+ST5Aqi52u7SwXJ89y57j0Tw=\""
+          "Value": "W/\"om5oo40FiSWHgNuceyMm6ztwyGAPqTZM2ISiqeYV/+c=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 08:29:33 GMT"
+          "Value": "Mon, 17 Mar 2025 12:38:07 GMT"
         },
         {
           "Name": "Vary",
@@ -57306,7 +57306,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-0hSaEEC0B36tq+TY3Ww+ST5Aqi52u7SwXJ89y57j0Tw="
+          "Value": "sha256-om5oo40FiSWHgNuceyMm6ztwyGAPqTZM2ISiqeYV/+c="
         }
       ]
     },
@@ -57329,7 +57329,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "12321"
+          "Value": "12320"
         },
         {
           "Name": "Content-Type",
@@ -57337,11 +57337,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"8pgFSOr7UlfIYzvs02tfOQP4XEIvpiRgpVz+BpX2DZM=\""
+          "Value": "\"8kkz96RerlgEPM7ewdNct/FAYdKofkwbFRtqH6OnQgg=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 17 Mar 2025 08:29:33 GMT"
+          "Value": "Mon, 17 Mar 2025 12:38:07 GMT"
         },
         {
           "Name": "Vary",
@@ -57351,7 +57351,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-8pgFSOr7UlfIYzvs02tfOQP4XEIvpiRgpVz+BpX2DZM="
+          "Value": "sha256-8kkz96RerlgEPM7ewdNct/FAYdKofkwbFRtqH6OnQgg="
         }
       ]
     },
