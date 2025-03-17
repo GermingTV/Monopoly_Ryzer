@@ -1,11 +1,7 @@
 {
   "mainAssemblyName": "MonopolyHTLEdition",
   "resources": {
-<<<<<<< HEAD
-    "hash": "sha256-D575IANIrSZUgb2+Ul/cnzMyB0x0NKCvs5PMOWSDE90=",
-=======
-    "hash": "sha256-Kq0cDYOzrjeeiAuPJATRD67ntIDq2QGmk2RlnW2KMR8=",
->>>>>>> github/master
+    "hash": "sha256-M294iPrBNuMU7g2V5t5Hs8/A8W0elpyYUFjhU/6ZE7c=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Authorization.qe23mgxr71.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.flveird317.wasm": "Microsoft.AspNetCore.Components.wasm",
@@ -205,13 +201,8 @@
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
-<<<<<<< HEAD
-      "MonopolyHTLEdition.ferqgmr8gi.wasm": "MonopolyHTLEdition.wasm",
-      "MonopolyHTLEdition.wscvwtczk4.pdb": "MonopolyHTLEdition.pdb"
-=======
-      "MonopolyHTLEdition.fxyrnzp59g.wasm": "MonopolyHTLEdition.wasm",
-      "MonopolyHTLEdition.99031l55fr.pdb": "MonopolyHTLEdition.pdb"
->>>>>>> github/master
+      "MonopolyHTLEdition.93bcpv48yn.wasm": "MonopolyHTLEdition.wasm",
+      "MonopolyHTLEdition.53vjao7kym.pdb": "MonopolyHTLEdition.pdb"
     },
     "jsModuleNative": {
       "dotnet.native.8bti36lthm.js": "sha256-HFADmT26AarHu4tMjFaTPxINmQjBJGtdPN+CKjtNMFE="
@@ -421,17 +412,10 @@
       "WindowsBase.377bly7twj.wasm": "sha256-0VmBdMjdc0nZGHDSfaGirT6y3mJTM0qx8eqCUC/rpiE=",
       "mscorlib.o0184ey5ia.wasm": "sha256-2GxNKZQJVJvYMUxSTuXa5V2qxawSMMHZtwG33SKVCZU=",
       "netstandard.hb3h2rr8mk.wasm": "sha256-DWn9+RH/ElZQ6imlYqVwZvir1KTzNwY18AzGmnyiymU=",
-<<<<<<< HEAD
-      "MonopolyHTLEdition.ferqgmr8gi.wasm": "sha256-N+WnJb9Oi3cgKVywezSi9CfMVjdm6B3ntSNu4IHp/XM="
+      "MonopolyHTLEdition.93bcpv48yn.wasm": "sha256-22egEHhhEUn5ErtOstIV7hj2e9aAw87RFluc8jx8EDc="
     },
     "pdb": {
-      "MonopolyHTLEdition.wscvwtczk4.pdb": "sha256-kIZ67sWl5oM/Z7f7JOLtrUfm33po7OaAtITF7yUwc8M="
-=======
-      "MonopolyHTLEdition.fxyrnzp59g.wasm": "sha256-k5xO4t3qDWgeC/1BtSmzwdw4m1id40UbPStCzLkHvE0="
-    },
-    "pdb": {
-      "MonopolyHTLEdition.99031l55fr.pdb": "sha256-8zbHpXM76g2zx29JJyb9inAvOw6r94u9lo0VCl9Kfhc="
->>>>>>> github/master
+      "MonopolyHTLEdition.53vjao7kym.pdb": "sha256-38Eha3W8Cq+lCmSwXQq/3Ge321IoDWM8sp84OiGo6+k="
     }
   },
   "cacheBootResources": true,
