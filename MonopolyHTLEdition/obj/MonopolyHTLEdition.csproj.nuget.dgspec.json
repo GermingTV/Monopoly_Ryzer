@@ -1,21 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj": {}
+    "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj": {
+    "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj",
+        "projectUniqueName": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj",
         "projectName": "MonopolyHTLEdition",
-        "projectPath": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj",
-        "packagesPath": "C:\\Users\\Dori\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEdition\\obj\\",
+        "projectPath": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\MonopolyHTLEdition.csproj",
+        "packagesPath": "C:\\Users\\leohe\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEdition\\obj\\",
         "projectStyle": "PackageReference",
-        "UsingMicrosoftNETSdk": false,
         "configFilePaths": [
-          "C:\\Users\\Dori\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\leohe\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -37,8 +36,9 @@
         "restoreAuditProperties": {
           "enableAudit": "true",
           "auditLevel": "low",
-          "auditMode": "all"
-        }
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
       },
       "frameworks": {
         "net9.0": {
@@ -56,13 +56,13 @@
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.0, )",
+              "version": "[9.0.2, )",
               "autoReferenced": true
             },
             "Microsoft.NET.Sdk.WebAssembly.Pack": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.0, )",
+              "version": "[9.0.2, )",
               "autoReferenced": true
             }
           },
@@ -80,7 +80,7 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-              "version": "[9.0.0, 9.0.0]"
+              "version": "[9.0.2, 9.0.2]"
             }
           ],
           "frameworkReferences": {
@@ -88,7 +88,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\Dori\\.dotnet\\sdk\\9.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Users\\leohe\\.dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
         }
       },
       "runtimes": {
