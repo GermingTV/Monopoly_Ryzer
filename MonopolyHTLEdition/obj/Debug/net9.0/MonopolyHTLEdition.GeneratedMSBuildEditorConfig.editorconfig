@@ -28,10 +28,6 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Dori/RiderProjects/Monopoly/MonopolyHTLEdition/Pages/Anleitung.razor]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQW5sZWl0dW5nLnJhem9y
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Users/Dori/RiderProjects/Monopoly/MonopolyHTLEdition/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
@@ -51,6 +47,10 @@ build_metadata.AdditionalFiles.CssScope = b-cej1oofwmm
 [C:/Users/Dori/RiderProjects/Monopoly/MonopolyHTLEdition/Layout/NavMenu.razor]
 build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-7ynjinl6wb
+
+[C:/Users/Dori/RiderProjects/Monopoly/MonopolyHTLEdition/Pages/Anleitung.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQW5sZWl0dW5nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-duptq9ydjv
 
 [C:/Users/Dori/RiderProjects/Monopoly/MonopolyHTLEdition/Pages/Game.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcR2FtZS5yYXpvcg==
