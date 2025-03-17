@@ -1,20 +1,21 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj": {}
+    "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj": {}
   },
   "projects": {
-    "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj": {
+    "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
+        "projectUniqueName": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
         "projectName": "MonopolyHTLEditionCL",
-        "projectPath": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
-        "packagesPath": "C:\\Users\\leohe\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\leohe\\RiderProjects\\Monopoly_Ryzer\\MonopolyHTLEditionCL\\obj\\",
+        "projectPath": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\MonopolyHTLEditionCL.csproj",
+        "packagesPath": "C:\\Users\\Dori\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Dori\\RiderProjects\\Monopoly\\MonopolyHTLEditionCL\\obj\\",
         "projectStyle": "PackageReference",
+        "UsingMicrosoftNETSdk": false,
         "configFilePaths": [
-          "C:\\Users\\leohe\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Dori\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -36,9 +37,8 @@
         "restoreAuditProperties": {
           "enableAudit": "true",
           "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.200"
+          "auditMode": "all"
+        }
       },
       "frameworks": {
         "net9.0": {
@@ -59,7 +59,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Users\\leohe\\.dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Users\\Dori\\.dotnet\\sdk\\9.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
