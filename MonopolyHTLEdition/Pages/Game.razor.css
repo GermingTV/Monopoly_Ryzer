@@ -43,14 +43,20 @@
 }
 
 #DorianHaus{
-    background-color: #9A3900;
+    background-color: #864e1f;
 }
 #PicDorian{
     background-image: url("image/FieldHTL/dorianHaus-Billig.png");
 }
 
 
-
+/*
+Monopoly Farben
+Hell-Blau : #97d1f6
+Magenta : #d42284
+Orange : #ea9a11
+Spanien-Rot : #df082a 
+ */
 
 #Gemeinschaftsfeld{
     

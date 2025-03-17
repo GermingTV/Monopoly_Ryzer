@@ -1,4 +1,14 @@
-.nigga[b-k7khts1g8a] {
+.wrapper[b-k7khts1g8a] {
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-direction: column;
+}
+article[b-k7khts1g8a] {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
 }

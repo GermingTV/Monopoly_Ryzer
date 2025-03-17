@@ -1,4 +1,6 @@
 @page "/Login"
+@using System.Reflection.Metadata
+@using System.Text
 <h3>Login</h3>
 <div class="wrapper">
 <article>
@@ -6,8 +8,35 @@
     <input type="email" placeholder="E-Mail">
     Password
     <input type="password" placeholder="Password">
+    <button type="button">
+        Log-In
+    </button>
+    <button type="button" @onclick="CreateLogInData">
+        Sign Up
+       
+    </button>
 </article>
 </div> 
 @code {
-    
+
+    public static void CreateLogInData()
+    {
+        var email = "";
+        var password = "";
+        var path = @"c:\LogInData.txt";
+        string[] loginData = [email + password];
+        if (!File.Exists(path))
+        {
+            File.WriteAllLines(path,loginData);
+        }
+        else
+        {
+            var existingLoginData = File.ReadAllLines(path);
+            var a = existingLoginData.Where(ld => ld.Contains(email + password));
+            if (a != null)
+            {
+                Console.WriteLine("Du hast bereits einen Account");
+            }
+        }
+    }
 }

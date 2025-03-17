@@ -9,117 +9,21 @@ main[b-cej1oofwmm] {
     flex: 1;
 }
 
-.sidebar[b-cej1oofwmm] {
-    background-image: linear-gradient(180deg, rgb(5, 39, 103) 0%, #3a0647 70%);
-}
-
-.top-row[b-cej1oofwmm] {
-    background-color: #FFFFFF;
-    border-bottom: 1px solid #d6d5d5;
-    justify-content: flex-end;
-    height: 3.5rem;
-    display: flex;
-    align-items: center;
-}
-
-    .top-row[b-cej1oofwmm]  a, .top-row[b-cej1oofwmm]  .btn-link {
-        white-space: nowrap;
-        margin-left: 1.5rem;
-        text-decoration: none;
-    }
-
-    .top-row[b-cej1oofwmm]  a:hover, .top-row[b-cej1oofwmm]  .btn-link:hover {
-        text-decoration: underline;
-    }
-
-    .top-row[b-cej1oofwmm]  a:first-child {
-        overflow: hidden;
-        text-overflow: ellipsis;
-    }
-
-@media (max-width: 640.98px) {
-    .top-row[b-cej1oofwmm] {
-        justify-content: space-between;
-    }
-
-    .top-row[b-cej1oofwmm]  a, .top-row[b-cej1oofwmm]  .btn-link {
-        margin-left: 0;
-    }
-}
-
-@media (min-width: 641px) {
-    .page[b-cej1oofwmm] {
-        flex-direction: row;
-    }
-
-    .sidebar[b-cej1oofwmm] {
-        width: 250px;
-        height: 100vh;
-        position: sticky;
-        top: 0;
-    }
-
-    .top-row[b-cej1oofwmm] {
-        position: sticky;
-        top: 0;
-        z-index: 1;
-    }
-
-    .top-row.auth[b-cej1oofwmm]  a:first-child {
-        flex: 1;
-        text-align: right;
-        width: 0;
-    }
-
-    .top-row[b-cej1oofwmm], article[b-cej1oofwmm] {
-        padding-left: 2rem !important;
-        padding-right: 1.5rem !important;
-    }
+#navigation[b-cej1oofwmm] {
+    border-bottom: grey;
+    background-color: #c90016;
 }
 /* /Layout/NavMenu.razor.rz.scp.css */
-.navbar-toggler[b-7ynjinl6wb] {
-    background-color: white;
-}
-
-.top-row[b-7ynjinl6wb] {
-    min-height: 3.5rem;
-    background-color: rgba(0,0,0,0.4);
-}
-
-.navbar-brand[b-7ynjinl6wb] {
-    font-size: 1.1rem;
-}
-
-.bi[b-7ynjinl6wb] {
-    display: inline-block;
-    position: relative;
-    width: 1.25rem;
-    height: 1.25rem;
-    margin-right: 0.75rem;
-    top: -1px;
-    background-size: cover;
-}
-
-.bi-
-
-.bi-drake-nav-menu[b-7ynjinl6wb] {
-    background-image: url("image/SkibbidyToilet.jpg");
-    background-position: center;
-}
-.bi-skibbidy-toilet-nav-menu[b-7ynjinl6wb] {
-    background-image: url("image/SkibbidyToilet.jpg");
-    background-position: center;
-}
-
-.bi-list-nested-nav-menu[b-7ynjinl6wb] {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='white' class='bi bi-list-nested' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M4.5 11.5A.5.5 0 0 1 5 11h10a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zm-2-4A.5.5 0 0 1 3 7h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm-2-4A.5.5 0 0 1 1 3h10a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5z'/%3E%3C/svg%3E");
-}
 
 .nav-item[b-7ynjinl6wb] {
     font-size: 0.9rem;
 }
+#headerLogo[b-7ynjinl6wb] {
+    width: 100%;
+    height: 100%;
+}
     .nav-item[b-7ynjinl6wb]  a {
-        color: black;
+        color: white;
         border-radius: 4px;
         height: 3rem;
         display: flex;
@@ -128,13 +32,11 @@ main[b-cej1oofwmm] {
     }
 
 .nav-item[b-7ynjinl6wb]  a.active {
-    background-color: rgba(255,255,255,0.37);
-    color: purple;
+    text-decoration: underline;
 }
 
 .nav-item[b-7ynjinl6wb]  a:hover {
-    background-color: rgba(255,255,255,0.1);
-    color: green;
+    text-decoration: underline;
 }
 
 @media (min-width: 641px) {
@@ -199,7 +101,7 @@ main[b-cej1oofwmm] {
 }
 
 #DorianHaus[b-5ckilt5adu]{
-    background-color: #9A3900;
+    background-color: #864e1f;
 }
 #PicDorian[b-5ckilt5adu]{
     background-image: url("image/FieldHTL/dorianHaus-Billig.png");
@@ -212,7 +114,17 @@ main[b-cej1oofwmm] {
     
 }
 /* /Pages/Login.razor.rz.scp.css */
-.nigga[b-k7khts1g8a] {
+.wrapper[b-k7khts1g8a] {
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-direction: column;
+}
+article[b-k7khts1g8a] {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
 }
